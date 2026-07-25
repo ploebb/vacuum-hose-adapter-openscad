@@ -10,4 +10,5 @@ connectorSettings =[
   osvacfSettings,
   osvacf32Settings,
   makitaMaleSettings,
-  boschSanderSettings];
+  boschSanderSettings,
+  siemensFemaleSettings];

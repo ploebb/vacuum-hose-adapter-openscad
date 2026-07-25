@@ -240,6 +240,14 @@ module adapter(
             help = help,
             $fn = $fn);
         }
+        else if(con[iStyle] == "siemens_female")
+        {
+          translate([0, 0, con[iLength]+con[iStopLength]])
+          mirror ([0,0,1])
+          SiemensFemaleConnector(
+            help = help,
+            $fn = $fn);
+        }
         else if(con[iStyle] == "osvacm" || con[iStyle] == "osvacm32")
         {
           translate([0, 0, con[iLength]+con[iStopLength]])
